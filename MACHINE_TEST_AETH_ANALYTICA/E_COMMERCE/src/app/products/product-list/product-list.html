@@ -1,0 +1,17 @@
+<div class="page-container">
+    <h2>Product List</h2>
+
+    <input (input)="search($event)" placeholder="Search products"  class="search-box"/>
+
+    <div class="grid">
+        @for (p of ps.products(); track p.id) {
+    <div class="card">
+        <img [src]="p.thumbnail" />
+        <h4>{{ p.title }}</h4>
+        <p>${{ p.price }}</p>
+        <a [routerLink]="['/products', p.id]">View</a>
+        <button class="btn-add" (click)="addToCart(p)">Add to Cart</button>
+    </div>
+    }
+    </div>
+</div>

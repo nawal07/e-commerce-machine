@@ -1,0 +1,85 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.page-container {
+  width: 100%;
+  padding: 20px;
+}
+
+.search-box {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+  text-align: center;
+}
+
+.card:hover {   
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #444;
+  font-weight: 600;
+}
+
+.card a {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 8px 15px;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.card a:hover {
+  background: #0056c3;
+}
+
+.btn-add {
+  margin-top: 10px;
+  margin-left: 10px;
+  padding: 8px 12px;
+  background: #28a745;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-add:hover {
+  background: #1f7e32;
+}

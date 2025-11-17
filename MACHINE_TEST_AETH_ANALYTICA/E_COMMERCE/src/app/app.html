@@ -1,0 +1,18 @@
+<nav class="navbar">
+<a routerLink="/products" routerLinkActive="active">Products</a>
+<a routerLink="/cart">Cart ({{ cart.totalCount() }})</a>
+@if (auth.isLoggedIn()) {
+
+    <span class="user">
+      {{ auth.user()?.firstName }}
+    </span>
+
+  } @else {
+
+    <a routerLink="/login" routerLinkActive="active">Login</a>
+
+  }
+
+</nav>
+
+<router-outlet></router-outlet>

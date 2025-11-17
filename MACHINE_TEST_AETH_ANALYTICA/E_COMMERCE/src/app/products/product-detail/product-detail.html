@@ -1,0 +1,17 @@
+<div class="detail-container">
+    @if (product) {
+    <div class="image-box">
+        <img [src]="product.thumbnail" />
+    </div>
+   <div class="info-box">
+    <h2>{{ product.title }}</h2>
+    <p>{{ product.description }}</p>
+
+    <div class="price">$ {{ product.price }}</div>
+
+    <button class="btn" (click)="addToCart(product)">Add to Cart</button>
+
+  </div>
+}
+  
+</div>
